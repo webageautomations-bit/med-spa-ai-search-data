@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this data, please credit WebAge and link to the study."
+type: dataset
+title: "What AI search reads about med spas in 50 US cities"
+abstract: "Every page that Claude's web search returned on December 21, 2026 for two questions about 50 US cities: the best med spa, and where to go for Botox. With the businesses named on the lists it read, and the med spa marketing agencies that ChatGPT, Gemini and Google's AI Mode named."
+authors:
+  - name: "WebAge"
+    website: "https://www.webage.io"
+date-released: 2026-12-22
+url: "https://www.webage.io/journal/med-spa-ai-search-study"
+license: CC-BY-4.0
+keywords:
+  - AI search
+  - local search
+  - generative engine optimization
+  - med spas
